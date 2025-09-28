@@ -23,7 +23,7 @@ def create_backup():
     api.upload_folder(
         os.environ.get('BACKUP_PATH'),
         os.environ.get('FOLDER_ID'),
-        f"{os.environ.get('BACKUP_NAME')}_{datetime.now().strftime("%d_%m_%Y")}")
+        f"{os.environ.get('BACKUP_NAME')}_{datetime.now().strftime('%d_%m_%Y')}")
 
 if __name__ == '__main__':
     start_scheduler()
