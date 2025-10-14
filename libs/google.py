@@ -71,7 +71,7 @@ class GoogleDriveAPI:
             item_path = os.path.join(local_path, item)
             if os.path.isdir(item_path):
                 folder_id = self.create_folder(item, parent_id)
-                self.upload_folder_rec(self.service, item_path, folder_id)
+                self.upload_folder_rec(item_path, folder_id)
             else:
                 print(f"uploading {item_path}")
                 self.upload_file(item_path, parent_id)
